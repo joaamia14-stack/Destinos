@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Elms Sans", sans-serif;
+}
+
+
+
+#portada {
+    min-height: 100vh;
+    background-image: url(varios/nicolas-flor--grnPuFNxcw-unsplash\ \(1\).jpg);
+    background-size: cover;
+    background-position: center bottom 40%;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 1em;
+    min-height: 15vh;
+    align-content: center;
+}
+
+#logo {
+    font-family: "Libre Bodoni", serif;
+    color: rgb(2, 31, 4);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.2em;
+    display: inline-block;
+}
+
+nav a {
+    margin: 0.1em;
+    color: rgb(2, 31, 4);
+}
+
+#textos {
+    min-height: 85vh;
+    align-content: center;
+    padding: 1em;
+}
+
+#portada h1 {
+    font-family: "Libre Bodoni", serif;
+    font-size: 2.5em;
+
+}
+
+#portada h2 {
+    font-weight: 300;
+    position: relative;
+    top: -0.6em;
+    left: -1em;
+}
+
+#portada #textos a {
+    background-color: white;
+    color: rgb(2, 31, 4);
+    padding: 0.5em 1em;
+    display: inline-block;
+    border-radius: 40px;
+
+}
+
+#portada #textos #invertido {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+#destinos{
+    background-color: rgb(0, 0, 0);
+    min-height: 100vh;
+    color: white;
+    align-content: center;
+}
+
+#destinos h2{
+     font-family: "Libre Bodoni", serif;
+     font-size: 2em;
+     text-align: center;
+     color: rgb(209, 214, 209);
+}
+
+#destinos h3{
+    font-family: "Libre Bodoni", serif;
+    font-size: 1.2em;
+    padding-bottom: 0.5em;
+
+}
+
+#destinos article{
+    padding-bottom: 1em;
+    text-align: center;
+}
+/* tablet */
+@media all and (min-width:768px) {
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #logo {
+        margin: 0;
+    }
+
+    #textos {
+        font-size: 1.15em;
+    }
+}
+
+/* desktop */
+@media all and (min-width:1200px) {
+    #portada h1 {
+        font-size: 4.5em;
+    }
+
+    #portada h2 {
+        font-size: 2em;
+        font-weight: 150;
+    }
+#logo{
+    font-size: 1.2em;
+}
+}
